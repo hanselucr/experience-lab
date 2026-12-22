@@ -1,0 +1,8 @@
+Experience Lab tracking QA
+1. Confirm pageView on initial load and each route change.
+2. Confirm buttonClick and navigationClick payloads.
+3. Confirm search term and result count.
+4. Confirm validation errors do not send personal form values.
+5. Confirm fileDownload filename and type.
+6. Confirm Target lab events are simulation only.
+7. Map events in Adobe Tags before enabling Web SDK delivery.

@@ -1,0 +1,7 @@
+event,description
+pageView,React route viewed
+buttonClick,Button activated
+formSubmit,Valid demo form submitted
+fileDownload,Sample resource downloaded
+searchSubmit,Search submitted
+targetExperienceView,Local experience selected
